@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom Premium Color System */
+  --color-gold-50: #faf7ee;
+  --color-gold-100: #f5eed3;
+  --color-gold-200: #eadb97;
+  --color-gold-300: #dec15a;
+  --color-gold-400: #d1a525;
+  --color-gold-500: #b88d1d;
+  --color-gold-600: #936814;
+  --color-gold-700: #714e11;
+  --color-gold-800: #543b12;
+  --color-gold-900: #3f2d12;
+
+  --color-platinum-50: #f8fafc;
+  --color-platinum-100: #f1f5f9;
+  --color-platinum-200: #e2e8f0;
+  --color-platinum-300: #cbd5e1;
+  --color-platinum-800: #1e293b;
+  --color-platinum-900: #0f172a;
+
+  --color-abyss-950: #06090f;
+  --color-abyss-900: #0a0f18;
+  --color-abyss-800: #121a28;
+  --color-abyss-700: #1c273a;
+  
+  --color-emerald-ocean: #00adb5;
+  --color-emerald-deep: #055e68;
+}
+
+/* Luxury Custom Classes & Animations */
+
+/* Glassmorphism */
+.glass-premium {
+  background: rgba(10, 15, 24, 0.75);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(222, 193, 90, 0.15);
+}
+
+.glass-premium-light {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-gold-hover {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-gold-hover:hover {
+  border-color: rgba(222, 193, 90, 0.45);
+  box-shadow: 0 0 25px rgba(222, 193, 90, 0.15);
+  transform: translateY(-4px);
+}
+
+/* Premium Typography Gradients */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f5eed3 0%, #dec15a 50%, #936814 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-ocean-gradient {
+  background: linear-gradient(135deg, #e0f2fe 0%, #38bdf8 50%, #0369a1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(222, 193, 90, 0.25);
+  border-radius: 4px;
+  border: 1px solid #020617;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(222, 193, 90, 0.45);
+}
+
+/* Shimmer animation for luxury cards & buttons */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(222, 193, 90, 0.1), transparent);
+  background-size: 200% 120%;
+  animation: shimmer 4s infinite linear;
+}
+
+/* 3D VIP Card container setup */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Pulse Glows */
+.pulse-gold-glow {
+  box-shadow: 0 0 15px rgba(222, 193, 90, 0.1);
+  animation: goldPulse 3s infinite ease-in-out;
+}
+
+@keyframes goldPulse {
+  0%, 100% { box-shadow: 0 0 15px rgba(222, 193, 90, 0.1); }
+  50% { box-shadow: 0 0 25px rgba(222, 193, 90, 0.35); }
+}
+
+/* Ambient dynamic grid background */
+.ambient-pattern {
+  background-image: 
+    radial-gradient(rgba(222, 193, 90, 0.03) 1px, transparent 1px),
+    radial-gradient(rgba(222, 193, 90, 0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
